@@ -7,7 +7,7 @@ A Lean 4 formalization of an exact extremal formula for permutations of consecut
 For a permutation $`a=(a_1,\ldots,a_n)`$ of $`\lbrace 1,\ldots,n\rbrace `$, put
 
 ```math
-c(a)=\left|\lbrace 1\le i<n:\gcd(a_i,a_{i+1})=1\rbrace \right|,\qquad
+c(a)=\vert\lbrace i:1\le i\lt n,\ \gcd(a_i,a_{i+1})=1\rbrace\vert,\qquad
 h(n)=\min_{a\in S_n} c(a).
 ```
 
