@@ -4,23 +4,23 @@
 
 A Lean 4 formalization of an exact extremal formula for permutations of consecutive positive integers.
 
-For a permutation $a=(a_1,\ldots,a_n)$ of $\{1,\ldots,n\}$, put
+For a permutation $`a=(a_1,\ldots,a_n)`$ of $`\lbrace 1,\ldots,n\rbrace `$, put
 
-$$
-c(a)=\left|\{1\le i<n:\gcd(a_i,a_{i+1})=1\}\right|,\qquad
+```math
+c(a)=\left|\lbrace 1\le i<n:\gcd(a_i,a_{i+1})=1\rbrace \right|,\qquad
 h(n)=\min_{a\in S_n} c(a).
-$$
+```
 
-Write $\pi(x)$ for the number of primes at most $x$. The proved theorem is
+Write $`\pi(x)`$ for the number of primes at most $`x`$. The proved theorem is
 
-$$
+```math
 \boxed{h(n)=\pi(n)-\pi(n/2)+
-\max\left\{1,\left\lceil\frac{\pi(n/2)-\pi(n/3)}{2}\right\rceil\right\}}
+\max\left\lbrace 1,\left\lceil\frac{\pi(n/2)-\pi(n/3)}{2}\right\rceil\right\rbrace }
 \qquad (n\ge4).
-$$
+```
 
 The exact identity is proved without a prime-counting assumption. The consequence
-$h(n)\sim 7n/(12\log n)$, obtained using the prime number theorem, is **not**
+$`h(n)\sim 7n/(12\log n)`$, obtained using the prime number theorem, is **not**
 separately formalized.
 
 ## Formalization
